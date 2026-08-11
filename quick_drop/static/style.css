@@ -1,0 +1,146 @@
+/* 🌈 Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* 🔐 Login Page */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    width: 320px;
+    text-align: center;
+    background: rgba(255,255,255,0.15);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+    color: white;
+}
+
+.login-container h1 {
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+}
+
+.login-container button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* 📁 Main Layout */
+.container {
+    width: 60%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logout {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.2);
+    color: white;
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.15);
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+    color: white;
+}
+
+/* Upload */
+.upload-form input {
+    margin-top: 10px;
+}
+
+.upload-form button {
+    margin-top: 10px;
+}
+
+/* File List */
+.file-list {
+    list-style: none;
+    padding: 0;
+}
+
+.file-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.file-name {
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 8px;
+    color: white;
+    margin-left: 5px;
+    font-size: 14px;
+}
+
+.download {
+    background: #2ecc71;
+}
+
+.delete {
+    background: #e74c3c;
+}
+
+/* Empty state */
+.empty {
+    opacity: 0.7;
+    text-align: center;
+}
+
+/* Hover */
+button:hover, .btn:hover {
+    opacity: 0.85;
+}
